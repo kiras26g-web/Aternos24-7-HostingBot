@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "frieand.aternos.me",
+    "port":42188,
     "version": "",
     "try-creative": false
   },
